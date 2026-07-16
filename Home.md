@@ -2,4 +2,4 @@
 
 Consulta la documentación en:
 
--  <https://seguidodoblado.github.io/fundamentosAngular2//>
+- <https://seguidodoblado.github.io/fundamentosAngular2//>

@@ -1,1 +1,0 @@
-Aquí describiremos las instalaciones necesarias para el proyecto
